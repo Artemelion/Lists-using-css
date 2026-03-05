@@ -1,0 +1,33 @@
+body
+{
+    line-height: 25px;
+}
+
+h1
+{
+    text-align: center;
+}
+
+.italicList ul
+{
+    list-style-position: inside;
+    text-align: center;
+    font-style: italic;
+}
+
+.italicList ul li
+{
+    border-bottom: 1px solid rgb(111, 205, 16);
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+}
+
+.list
+{
+    font-style:inherit;
+}
+
+.list ol > li
+{
+    padding-left: 10px;
+}

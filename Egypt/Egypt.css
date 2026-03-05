@@ -1,0 +1,27 @@
+body
+{
+    padding: 0;
+    margin: 0;
+}
+
+h1, h2
+{
+    color: green;
+    text-align: center;
+}
+
+p
+{
+    margin-left: 1%;
+}
+
+dl
+{
+    margin-left: 1%;
+}
+
+dl dt
+{
+    font-weight: 700;
+    margin-top: 0.6%;
+}

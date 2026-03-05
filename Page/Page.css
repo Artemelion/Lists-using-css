@@ -1,0 +1,44 @@
+body
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 0.7%;
+    margin-right: 3%;
+    text-align: justify;
+}
+
+body *:not(h2):not(body)
+{
+    font-size: 15px;
+}
+
+.title
+{
+    font-weight:600;
+    color: green;
+    text-align: center;
+}
+
+.subtitle
+{
+    font-weight:600;
+    color: red;
+}
+
+dl dt
+{
+    color: red;
+    font-weight: 700;
+}
+
+dl dd hr
+{
+    border: none;
+    height: 2px;
+    background-color: red;
+}
+
+ul li span
+{
+    color: green;
+    font-weight:700;
+}
